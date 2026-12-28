@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shanzy Collection | Pakistani Women's Ready-to-Wear, Rawalpindi</title>
+<meta name="description" content="Elegant Pakistani ready-to-wear for women. Order online or visit us in Rawalpindi.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="top">Online and in-store shopping in Rawalpindi</div>
+<header><a class="brand" href="#home"><img src="images/logo.png" alt=""><span>Shanzy<br>Collection</span></a>
+<nav id="nav"></nav><button onclick="openWish()">♡ <b id="wn">0</b></button><button onclick="openCart()">Bag <b id="cn">0</b></button></header>
+<section id="home" class="hero"><div><h1>Style that speaks elegance</h1>
+<p>Discover timeless Pakistani ready-to-wear fashion, designed to make every moment beautiful.</p>
+<a class="btn" href="#shop">Shop now</a> <a class="btn line" href="#cats">Explore collection</a></div>
+<img src="images/teal.jpg" alt="Aqua outfit with teal dupatta"></section>
+<h2 id="cats">Shop by category</h2><div id="circles"></div>
+<h2 id="shop">The collection</h2>
+<div class="filters"><input id="q" type="search" placeholder="Search outfits"><select id="cat"></select><select id="size"></select>
+<input id="max" type="number" min="0" placeholder="Max price (PKR)"></div>
+<div id="grid"></div>
+<section id="about" class="band"><h2>About Shanzy Collection</h2><p>A Pakistani women's fashion label offering elegant, stylish and comfortable ready-to-wear outfits. We care about quality, modern design and happy customers, and you can shop with us online or in person.</p></section>
+<section id="reviews"><h2>Share your review</h2><p>Reviews from customers will appear here once received.</p>
+<form onsubmit="sendReview(event)"><input name="n" placeholder="Your name" required><select name="s"><option>5 stars</option><option>4 stars</option><option>3 stars</option><option>2 stars</option><option>1 star</option></select><textarea name="t" placeholder="Your review" required></textarea><button class="btn">Send review on WhatsApp</button></form></section>
+<section id="store"><h2>Visit our store</h2><p id="info"></p><iframe id="map" title="Store map" loading="lazy"></iframe><p><a class="btn" id="dir" target="_blank">Get directions</a></p></section>
+<footer id="contact"><img src="images/logo.png" alt="Shanzy Collection"><p>Follow us</p><p id="social"></p><p>Raast, Bank Transfer, Cash on Delivery</p></footer>
+<a class="wa" id="wa" target="_blank">Chat with us</a>
+<dialog id="dlg"><button class="x" onclick="dlg.close()" aria-label="Close">✕</button><div id="box"></div></dialog>
+<script src="config.js"></script><script src="app.js"></script></body></html>
