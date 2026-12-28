@@ -11,7 +11,7 @@ const SHOP = {
 };
 const TBC = "Fabric details to be added";
 const P = (id, name, cats, desc, colors) => ({ id, name, cats, desc, colors, image:`${id}.jpg`,
-  price:null, fabric:TBC, sizes:["XS","S","M","L","XL"], stock:"Ask for availability" });
+  price:4000, fabric:TBC, sizes:["XS","S","M","L","XL"], stock:"Ask for availability" });
 const PRODUCTS = [
   P("teal","Graceful Serenity",["Formal Wear","Luxury Pret","New Arrivals"],"Aqua long shirt and flared trousers with a deep teal dupatta.",["Aqua"]),
   P("navy","Royal Blue Elegance",["Casual Wear","Everyday Wear","New Arrivals"],"Navy straight suit with embellished edges and a sky-blue net dupatta.",["Navy"]),
